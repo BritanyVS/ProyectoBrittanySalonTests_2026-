@@ -1,0 +1,12 @@
+{
+  "name": "grupo_4_testing_e2e",
+  "version": "1.0.0",
+  "description": "Pruebas E2E para el frontend con Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.42.0"
+  }
+}
