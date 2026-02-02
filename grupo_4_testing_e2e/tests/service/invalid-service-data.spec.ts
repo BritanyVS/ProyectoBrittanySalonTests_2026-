@@ -1,7 +1,5 @@
 import { test, expect } from '@playwright/test';
 
-
-
 test('No permite enviar datos inválidos en crear servicio', async ({ page }) => {
   await page.goto('http://localhost:3000/services/create');
   await page.fill('input[name="serviceName"]', '');
