@@ -1,0 +1,162 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link "Brittany Salon Brittany SALON" [ref=e4] [cursor=pointer]:
+        - /url: /dashboard
+        - img "Brittany Salon" [ref=e6]
+        - generic [ref=e7]:
+          - generic [ref=e8]: Brittany
+          - generic [ref=e9]: SALON
+      - generic [ref=e10]:
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - link "Citas" [ref=e13] [cursor=pointer]:
+              - /url: /appointment/list/employee
+          - listitem [ref=e14]:
+            - link "Clientes" [ref=e15] [cursor=pointer]:
+              - /url: /clients
+          - listitem [ref=e16]:
+            - link "Servicios" [ref=e17] [cursor=pointer]:
+              - /url: /services
+          - listitem [ref=e18]:
+            - link "Empleados" [ref=e19] [cursor=pointer]:
+              - /url: /employees
+          - listitem [ref=e20]:
+            - link "Pagos" [ref=e21] [cursor=pointer]:
+              - /url: "#pagos"
+        - link [ref=e23] [cursor=pointer]:
+          - /url: /profile
+          - img [ref=e24]
+  - generic [ref=e28]:
+    - generic [ref=e30]:
+      - heading " Filtrar Citas" [level=5] [ref=e31]:
+        - generic [ref=e32]: 
+        - text: Filtrar Citas
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - generic [ref=e35]: Estado
+          - combobox [ref=e36]:
+            - option "Todos los estados" [selected]
+            - option "Pendiente"
+            - option "Completada"
+            - option "Cancelada"
+        - generic [ref=e37]:
+          - generic [ref=e38]: Fecha
+          - textbox [ref=e39]
+    - generic [ref=e40]:
+      - generic [ref=e42]:
+        - generic [ref=e44]:
+          - button "" [ref=e45] [cursor=pointer]:
+            - generic [ref=e46]: 
+          - heading "Febrero 2026" [level=4] [ref=e47]
+          - button "" [ref=e48] [cursor=pointer]:
+            - generic [ref=e49]: 
+        - generic [ref=e50]:
+          - generic [ref=e51]:
+            - generic [ref=e53]: Dom
+            - generic [ref=e55]: Lun
+            - generic [ref=e57]: Mar
+            - generic [ref=e59]: Mié
+            - generic [ref=e61]: Jue
+            - generic [ref=e63]: Vie
+            - generic [ref=e65]: Sáb
+          - generic [ref=e66]:
+            - generic [ref=e68] [cursor=pointer]:
+              - generic [ref=e69]: "1"
+              - generic [ref=e71]: 10:00 AM
+            - generic [ref=e73] [cursor=pointer]:
+              - generic [ref=e74]: "2"
+              - generic [ref=e76]: 2:00 PM
+            - generic [ref=e79] [cursor=pointer]: "3"
+            - generic [ref=e81] [cursor=pointer]:
+              - generic [ref=e82]: "4"
+              - generic [ref=e84]: 10:00 AM
+            - generic [ref=e86] [cursor=pointer]:
+              - generic [ref=e87]: "5"
+              - generic [ref=e89]: 10:00 AM
+            - generic [ref=e92] [cursor=pointer]: "6"
+            - generic [ref=e95] [cursor=pointer]: "7"
+            - generic [ref=e98] [cursor=pointer]: "8"
+            - generic [ref=e101] [cursor=pointer]: "9"
+            - generic [ref=e104] [cursor=pointer]: "10"
+            - generic [ref=e107] [cursor=pointer]: "11"
+            - generic [ref=e110] [cursor=pointer]: "12"
+            - generic [ref=e113] [cursor=pointer]: "13"
+            - generic [ref=e116] [cursor=pointer]: "14"
+            - generic [ref=e119] [cursor=pointer]: "15"
+            - generic [ref=e121] [cursor=pointer]:
+              - generic [ref=e122]: "16"
+              - generic [ref=e124]: 1:30 PM
+            - generic [ref=e127] [cursor=pointer]: "17"
+            - generic [ref=e130] [cursor=pointer]: "18"
+            - generic [ref=e132] [cursor=pointer]:
+              - generic [ref=e133]: "19"
+              - generic [ref=e135]: 12:00 PM
+            - generic [ref=e138] [cursor=pointer]: "20"
+            - generic [ref=e140] [cursor=pointer]:
+              - generic [ref=e141]: "21"
+              - generic [ref=e143]: 11:00 AM
+            - generic [ref=e146] [cursor=pointer]: "22"
+            - generic [ref=e149] [cursor=pointer]: "23"
+            - generic [ref=e152] [cursor=pointer]: "24"
+            - generic [ref=e155] [cursor=pointer]: "25"
+            - generic [ref=e158] [cursor=pointer]: "26"
+            - generic [ref=e161] [cursor=pointer]: "27"
+            - generic [ref=e164] [cursor=pointer]: "28"
+      - generic [ref=e165]:
+        - generic [ref=e166]:
+          - heading " Selecciona un día" [level=5] [ref=e168]:
+            - generic [ref=e169]: 
+            - text: Selecciona un día
+          - generic [ref=e171]:
+            - generic [ref=e172]: 
+            - paragraph [ref=e173]: Haz clic en un día del calendario para ver las citas
+        - generic [ref=e175]:
+          - heading " Estados de citas" [level=6] [ref=e176]:
+            - generic [ref=e177]: 
+            - text: Estados de citas
+          - generic [ref=e178]:
+            - generic [ref=e181]: Pendiente
+            - generic [ref=e184]: Completada
+            - generic [ref=e187]: Cancelada
+  - contentinfo [ref=e188]:
+    - generic [ref=e189]:
+      - generic [ref=e190]:
+        - generic [ref=e191]:
+          - generic [ref=e192]:
+            - img "Brittany Salon" [ref=e194]
+            - generic [ref=e195]:
+              - generic [ref=e196]: Brittany
+              - generic [ref=e197]: SALON
+          - paragraph [ref=e198]: Tu destino de belleza y estilo. Profesionales dedicados a realizar tu imagen con servicios de primera calidad.
+        - generic [ref=e199]:
+          - heading "Información de Contacto" [level=4] [ref=e200]
+          - generic [ref=e201]:
+            - generic [ref=e202]:
+              - generic [ref=e203]: 📍
+              - paragraph [ref=e205]: Direccion
+            - generic [ref=e206]:
+              - generic [ref=e207]: 📞
+              - paragraph [ref=e208]: numero
+            - generic [ref=e209]:
+              - generic [ref=e210]: ✉️
+              - paragraph [ref=e211]: correo
+            - generic [ref=e212]:
+              - generic [ref=e213]: 🕐
+              - generic [ref=e214]:
+                - paragraph [ref=e215]: "Lunes - Viernes: 9:00 AM - 8:00 PM"
+                - paragraph [ref=e216]: "Sábado: 9:00 AM - 6:00 PM"
+                - paragraph [ref=e217]: "Domingo: Cerrado"
+        - generic [ref=e218]:
+          - heading "Nuestra Ubicación" [level=4] [ref=e219]
+          - iframe [ref=e221]:
+            
+      - separator [ref=e222]
+      - paragraph [ref=e224]: © 2026 Brittany Salon
+  - button "Open Next.js Dev Tools" [ref=e230] [cursor=pointer]:
+    - img [ref=e231]
+  - alert [ref=e234]
+```

@@ -1,0 +1,200 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link [ref=e4] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e6]
+        - generic [ref=e7]:
+          - generic [ref=e8]: Brittany
+          - generic [ref=e9]: SALON
+      - generic [ref=e10]:
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - link [ref=e13] [cursor=pointer]:
+              - /url: /appointment/list/employee
+              - text: Citas
+          - listitem [ref=e14]:
+            - link [ref=e15] [cursor=pointer]:
+              - /url: /clients
+              - text: Clientes
+          - listitem [ref=e16]:
+            - link [ref=e17] [cursor=pointer]:
+              - /url: /services
+              - text: Servicios
+          - listitem [ref=e18]:
+            - link [ref=e19] [cursor=pointer]:
+              - /url: /employees
+              - text: Empleados
+          - listitem [ref=e20]:
+            - link [ref=e21] [cursor=pointer]:
+              - /url: "#pagos"
+              - text: Pagos
+        - link [ref=e23] [cursor=pointer]:
+          - /url: /profile
+          - img [ref=e24]
+  - generic [ref=e28]:
+    - generic [ref=e30]:
+      - generic [ref=e31]: RESERVA AHORA
+      - heading [level=1] [ref=e32]: Agenda tu Cita
+      - paragraph [ref=e33]: Reserva tu cita y déjanos transformar tu imagen. Nuestro equipo de profesionales está listo para ofrecerte la mejor experiencia en belleza.
+      - generic [ref=e34]:
+        - generic [ref=e36]: 
+        - generic [ref=e37]:
+          - heading [level=5] [ref=e38]: Horario de Atención
+          - paragraph [ref=e39]: "Lunes a Viernes: 8:00 AM - 6:00 PM"
+          - paragraph [ref=e40]: "Sábado: 8:00 AM - 5:00 PM"
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - heading [level=5] [ref=e44]:
+          - generic [ref=e45]: 
+          - text: Catálogo de Productos
+        - paragraph [ref=e46]: Si deseas, puedes apartar productos y estos estarán listos el día de tu cita
+      - generic [ref=e47]:
+        - generic [ref=e50]:
+          - img [ref=e51]
+          - generic [ref=e52]:
+            - generic [ref=e53]:
+              - heading [level=6] [ref=e54]: Shampoo profesional con keratina y argán para cabello dañado.
+              - paragraph [ref=e55]: Shampoo especial para cabello seco y maltratado con ingredientes naturales
+              - paragraph [ref=e56]: ₡12,000
+            - button [ref=e57] [cursor=pointer]:
+              - generic [ref=e58]: 
+              - text: Seleccionar
+        - generic [ref=e61]:
+          - img [ref=e62]
+          - generic [ref=e63]:
+            - generic [ref=e64]:
+              - heading [level=6] [ref=e65]: Tratamiento intensivo que hidrata y devuelve el brillo natural.
+              - paragraph [ref=e66]: Acondicionador que devuelve la vida a tu cabello
+              - paragraph [ref=e67]: ₡15,000
+            - button [ref=e68] [cursor=pointer]:
+              - generic [ref=e69]: 
+              - text: Seleccionar
+        - generic [ref=e72]:
+          - img [ref=e73]
+          - generic [ref=e74]:
+            - generic [ref=e75]:
+              - heading [level=6] [ref=e76]: Esmalte en gel de larga duración con acabado brillante.
+              - paragraph [ref=e77]: Tratamiento intensivo para nutrición profunda
+              - paragraph [ref=e78]: ₡9,000
+            - button [ref=e79] [cursor=pointer]:
+              - generic [ref=e80]: 
+              - text: Seleccionar
+        - generic [ref=e83]:
+          - img [ref=e84]
+          - generic [ref=e85]:
+            - generic [ref=e86]:
+              - heading [level=6] [ref=e87]: Crema facial con ácido salicílico para piel grasa.
+              - paragraph [ref=e88]: Sérum concentrado para reparación de puntas
+              - paragraph [ref=e89]: ₡8,000
+            - button [ref=e90] [cursor=pointer]:
+              - generic [ref=e91]: 
+              - text: Seleccionar
+        - generic [ref=e94]:
+          - img [ref=e95]
+          - generic [ref=e96]:
+            - generic [ref=e97]:
+              - heading [level=6] [ref=e98]: Aceite nutritivo con vitamina E para uñas saludables.
+              - paragraph [ref=e99]: Protección contra el calor de secadores y planchas
+              - paragraph [ref=e100]: ₡5,000
+            - button [ref=e101] [cursor=pointer]:
+              - generic [ref=e102]: 
+              - text: Seleccionar
+    - generic [ref=e105]:
+      - generic [ref=e106]:
+        - generic [ref=e107]:
+          - generic [ref=e108]: 
+          - text: Nombre Completo
+          - generic [ref=e109]: No editable
+        - textbox [disabled] [ref=e110]:
+          - /placeholder: Tu nombre
+      - generic [ref=e111]:
+        - generic [ref=e112]:
+          - generic [ref=e113]:
+            - generic [ref=e114]: 
+            - text: Teléfono
+            - generic [ref=e115]: No editable
+          - textbox [disabled] [ref=e116]:
+            - /placeholder: 8888-8888
+          - text: "Formato: 8888-8888"
+        - generic [ref=e117]:
+          - generic [ref=e118]:
+            - generic [ref=e119]: 
+            - text: Email
+            - generic [ref=e120]: No editable
+          - textbox [disabled] [ref=e121]:
+            - /placeholder: tu@gmail.com
+      - generic [ref=e122]:
+        - generic [ref=e123]:
+          - generic [ref=e124]:
+            - generic [ref=e125]: 
+            - text: Fecha
+          - textbox [ref=e126]: 2026-02-05
+        - generic [ref=e127]:
+          - generic [ref=e128]:
+            - generic [ref=e129]: 
+            - text: Hora
+          - combobox [ref=e130]
+      - generic [ref=e131]:
+        - generic [ref=e132]: Servicios
+        - generic [ref=e133]:
+          - combobox [ref=e134]
+          - button [ref=e135] [cursor=pointer]:
+            - generic [ref=e136]: 
+            - text: Agregar
+      - button [ref=e137] [cursor=pointer]: Confirmar Cita
+  - contentinfo [ref=e138]:
+    - generic [ref=e139]:
+      - generic [ref=e140]:
+        - generic [ref=e141]:
+          - generic [ref=e142]:
+            - img [ref=e144]
+            - generic [ref=e145]:
+              - generic [ref=e146]: Brittany
+              - generic [ref=e147]: SALON
+          - paragraph [ref=e148]: Tu destino de belleza y estilo. Profesionales dedicados a realizar tu imagen con servicios de primera calidad.
+        - generic [ref=e149]:
+          - heading [level=4] [ref=e150]: Información de Contacto
+          - generic [ref=e151]:
+            - generic [ref=e152]:
+              - generic [ref=e153]: 📍
+              - paragraph [ref=e155]: Direccion
+            - generic [ref=e156]:
+              - generic [ref=e157]: 📞
+              - paragraph [ref=e158]: numero
+            - generic [ref=e159]:
+              - generic [ref=e160]: ✉️
+              - paragraph [ref=e161]: correo
+            - generic [ref=e162]:
+              - generic [ref=e163]: 🕐
+              - generic [ref=e164]:
+                - paragraph [ref=e165]: "Lunes - Viernes: 9:00 AM - 8:00 PM"
+                - paragraph [ref=e166]: "Sábado: 9:00 AM - 6:00 PM"
+                - paragraph [ref=e167]: "Domingo: Cerrado"
+        - generic [ref=e168]:
+          - heading [level=4] [ref=e169]: Nuestra Ubicación
+          - iframe [ref=e171]:
+            
+      - separator [ref=e172]
+      - paragraph [ref=e174]: © 2026 Brittany Salon
+  - generic [ref=e179] [cursor=pointer]:
+    - button [ref=e180]:
+      - img [ref=e181]
+    - generic [ref=e184]:
+      - button [ref=e185]:
+        - generic [ref=e186]:
+          - generic [ref=e187]: "0"
+          - generic [ref=e188]: "1"
+        - generic [ref=e189]: Issue
+      - button [ref=e190]:
+        - img [ref=e191]
+  - alert [ref=e193]
+  - dialog "Por favor selecciona un servicio" [ref=e195]:
+    - heading "Por favor selecciona un servicio" [level=2] [ref=e200]
+    - generic [ref=e201]: Ha ocurrido un error inesperado
+    - text: "!"
+    - button "Cerrar" [active] [ref=e203] [cursor=pointer]
+```
