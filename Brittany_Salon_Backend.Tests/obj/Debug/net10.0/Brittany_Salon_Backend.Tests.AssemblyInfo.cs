@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Brittany_Salon_Backend.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c5fcd8463abec4e6e804bb5bc56eb9ffee406179")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6e7be9f43145f8865b17113526cfc4549d35a049")]
 [assembly: System.Reflection.AssemblyProductAttribute("Brittany_Salon_Backend.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Brittany_Salon_Backend.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
