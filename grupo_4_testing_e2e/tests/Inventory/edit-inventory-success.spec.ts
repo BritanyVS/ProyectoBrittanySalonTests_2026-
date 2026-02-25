@@ -1,0 +1,21 @@
+import { test, expect } from '@playwright/test';
+test('Permite editar un inventario exitosamente', async ({ page }) => {
+  await page.goto('http://localhost:3000/inventories');
+  await page.waitForSelector('table');
+  const inventoryRow = page.locator('table tbody tr').first();
+  await expect(inventoryRow).toBeVisible();
+  await inventoryRow.locator('button.btn-outline-warning').click();
+  await page.waitForLoadState('networkidle');
+  await expect(page.locator('h3')).toContainText('Editar Inventario');
+  const productSelect = page.locator('select[name="productId"]');
+  await expect(productSelect).toBeDisabled();
+  const quantityInput = page.locator('input[name="quantity"]');
+  await expect(quantityInput).toBeVisible();
+  await expect(page.locator('input[name="minimumStock"]')).toBeVisible();
+  await expect(page.locator('input[name="maximumStock"]')).toBeVisible();
+  await expect(page.locator('input[name="location"]')).toBeVisible();
+  await expect(page.locator('textarea[name="notes"]')).toBeVisible();
+  await quantityInput.fill('150');
+  await page.fill('input[name="location"]', 'Bodega B - Estante 3');
+  await expect(page.getByRole('button', { name: /actualizar/i })).toBeVisible();
+});
